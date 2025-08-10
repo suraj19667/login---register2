@@ -1,0 +1,12 @@
+{{msg}}
+
+
+<form action="{% url 'login' %}" method="post">
+    {% csrf_token %}
+ email: <input type="email" name="email" value="{{email}}" ><br><br>
+<br>
+{{pmsg}} <br>
+ pass: <input type="pass" name="password" ><br><br>
+ <button type="submit">login</button>
+
+ </form>
